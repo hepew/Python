@@ -1,0 +1,20 @@
+frase = 'Programando em Python'
+print(frase[5:11])
+print(frase[::2])
+print(frase[2:10:2])
+print(frase.count('o'))
+print(frase.upper().count('M'))
+print(frase.upper())
+print(frase.replace('Python', "Java"))
+print('em' in frase)
+print(frase.find('Python'))
+print(frase.find('PYTHON'))
+print(frase.lower().find('programando'))
+print(frase.split())
+
+dividido = frase.split()
+print(dividido[0])
+print(dividido[1][0]) #letra e (em)
+
+juncao = ''.join(frase)
+print(juncao)
